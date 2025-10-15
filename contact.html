@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harvey Kalles</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="grey">
+        <header>
+            <h1>Sarah Collings Realty Inc.</h1>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="activelist.html">Active Listings</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="sitemap.html">Sitemap</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <h2>Contact Information</h2>
+            <form method="post" action="mailto:sarahcollins@harveykalles.com">
+                <div>
+                    <label for="name">Your Name: </label>
+                    <input type="text" id="name" name="name">
+                </div>
+                <div>
+                    <label for="phoneNumber">Your Phone Number: </label>
+                    <input type="text" id="phoneNumber" name="phoneNumber">
+                </div>
+                <fieldset>
+                    <legend>Property preferences</legend>
+
+                    <div>
+                        <label for="propertyType">Your Preferred Property Type: </label>
+                        <input list="properties" name="propertyType" id="propertyType" size="15px">
+                        <datalist id="properties">
+                        <option value="RV">RV</option>
+                        <option value="Tiny House">Tiny House</option>
+                        <option value="Condominium">Condominium</option>
+                        <option value="Townhouse">Townhouse</option>
+                        <option value="Detached">Detached</option>
+                        </datalist>
+                    </div>
+
+                    <div>
+                        <label for="numberRooms">Number of Rooms: </label>
+                        <input list="rooms" id="numberRooms" name="numberRooms" size="15px">
+                        <datalist id="rooms">
+                            <option value="Studio">Studio</option>
+                            <option value="One Room">One Room</option>
+                            <option value="Two Rooms">Two Rooms</option>
+                            <option value="Three Rooms">Three Rooms</option>
+                            <option value="Four Rooms">Four Rooms</option>
+                        </datalist>
+                    </div>
+
+                    <div>
+                        <label for="numberBathrooms">Number of Bathrooms: </label>
+                        <input list="bathrooms" id="numberBathrooms" name="numberBathrooms" size="5px">
+                        <datalist id="bathrooms">
+                            <option value="One">One</option>
+                            <option value="Two">Two</option>
+                            <option value="Three">Three</option>
+                            <option value="Four">Four</option>
+                        </datalist>
+                    </div>
+
+                    <div>
+                        <label for="budget">Budget: $</label>
+                        <input type="number" id="budget" name="budget" value="600000" step="50000" size="15px">
+                    </div>
+                    <div>
+                        <p>Other Comments:</p>
+                        <textarea id="comments" name="comments" rows="5" cols="80" placeholder="Please enter any other comments you may have here"></textarea>
+                    </div>
+
+                </fieldset>
+
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+            </form>
+        </main>
+
+        <div id="photo-position">
+            <img src="img/agent Sarah Collins.jpg" width="90%" height="auto">
+            <p>Phone:  (416) 509-9020 </p>
+            <p>Email: </p><a href="mailto:sarahcollins@harveykalles.com">sarahc@hkalles.com</a>     
+        </div>
+        <footer>
+            Copyright &copy; 2023
+        </footer>
+    </div>
+</body>
+</html>
